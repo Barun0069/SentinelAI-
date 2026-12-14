@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.sentinelai-preview-store.json
+.sentinelai-preview-reports/
+.sentinelai-preview-datasets/

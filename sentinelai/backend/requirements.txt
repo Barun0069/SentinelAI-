@@ -1,0 +1,34 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+httpx==0.28.1
+pytest==8.3.4
+
+# PostgreSQL & Authentication
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.20
+
+# Data Processing, ML, Deep Learning & SHAP
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.6.0
+xgboost==2.1.3
+shap==0.46.0
+torch==2.5.1
+joblib==1.4.2
+
+# Six Specialized AI Agents & Groq Cloud AI
+langgraph==0.2.60
+langchain-core==0.3.28
+langchain-groq==0.2.2
+groq==0.13.1
+
+# PDF & Analytical Reporting
+reportlab==4.2.5
+matplotlib==3.10.0

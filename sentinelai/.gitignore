@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables (never commit secrets)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Data, Models, and Generated Reports
+backend/datasets/*.csv
+backend/datasets/*.txt
+backend/trained_models/*.pkl
+backend/trained_models/*.joblib
+backend/trained_models/*.pt
+backend/reports/*.pdf
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

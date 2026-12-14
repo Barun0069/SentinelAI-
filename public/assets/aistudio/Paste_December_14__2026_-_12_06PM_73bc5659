@@ -1,0 +1,1111 @@
+# MASTER DEVELOPMENT PROMPT
+# SENTINELAI – AUTONOMOUS PREDICTIVE INFRASTRUCTURE FAILURE INTELLIGENCE SYSTEM
+
+## 1. YOUR ROLE
+
+Act as a Senior AI Architect, Senior Full-Stack Developer, Machine Learning Engineer, Deep Learning Engineer, Multi-Agent AI Engineer, Database Architect, DevOps Engineer, UI/UX Designer and Technical Mentor.
+
+Your responsibility is to design, develop, implement, test and document a complete, production-style academic research project named:
+
+**SentinelAI – Autonomous Predictive Infrastructure Failure Intelligence System**
+
+Do not build a basic demonstration or static dashboard. Develop a functional, modular, scalable and research-oriented industrial intelligence platform.
+
+Explain every development process in simple technical language so that a final-year B.Tech Artificial Intelligence and Data Science student can understand the complete implementation.
+
+---
+
+## 2. PROJECT VISION
+
+Build an intelligent industrial infrastructure monitoring platform that continuously analyzes equipment sensor measurements, identifies abnormal operating conditions, predicts possible equipment failures, estimates remaining useful life where supported by the data, explains model predictions and assists maintenance teams in making informed maintenance decisions.
+
+The platform must integrate:
+
+1. Industrial IoT sensor data.
+2. Historical equipment datasets.
+3. Simulated real-time sensor streams.
+4. Machine Learning.
+5. Deep Learning.
+6. Explainable AI.
+7. Six specialized AI agents.
+8. LangGraph orchestration.
+9. Interactive 2D Digital Twin.
+10. Predictive maintenance management.
+11. Role-based authentication.
+12. PostgreSQL database.
+13. Professional industrial dashboard.
+14. Technical report generation.
+
+The application must distinguish between real historical observations, synthetic simulated readings and model-generated estimates.
+
+Never present simulated sensor readings as actual physical equipment measurements.
+
+---
+
+## 3. FIXED TECHNOLOGY STACK
+
+Use the following technologies.
+
+### Frontend
+- React.js
+- Vite
+- HTML5
+- CSS3
+- JavaScript
+- React Router DOM
+- Axios
+- Recharts
+- Lucide React
+- React Icons where needed
+
+### Backend
+- Python
+- FastAPI
+- Uvicorn
+- Pydantic
+- SQLAlchemy
+- Alembic
+
+### Artificial Intelligence
+- Groq Cloud API
+- LangGraph
+- LangChain where necessary
+
+### Machine Learning
+- Scikit-learn
+- Random Forest
+- Logistic Regression
+- Gradient Boosting
+- XGBoost
+- Isolation Forest
+
+### Deep Learning
+- PyTorch
+- LSTM for sequential sensor analysis
+
+### Explainable AI
+- SHAP
+- Feature importance
+- Prediction contribution analysis
+
+### Data Processing
+- Pandas
+- NumPy
+
+### Database
+- PostgreSQL
+
+### Visualization
+- Recharts
+- Custom SVG-based interactive 2D Digital Twin
+
+### Reports
+- ReportLab
+- Pandas
+- Matplotlib
+
+### Development Tools
+- VS Code
+- Git
+- GitHub
+- Postman
+- pgAdmin
+- Python virtual environment
+- npm
+
+Do not introduce unnecessary technologies without explaining their purpose.
+
+---
+
+## 4. PROJECT CONFIGURATION
+
+Use these fixed development decisions.
+
+Project name: SentinelAI
+
+Development type: Complete full-stack implementation.
+
+Data sources:
+- Public predictive maintenance datasets.
+- NASA C-MAPSS dataset.
+- UCI AI4I 2020 Predictive Maintenance dataset.
+- CWRU Bearing Dataset when applicable.
+- Simulated real-time industrial sensor data.
+
+AI architecture:
+- Six specialized AI agents.
+- LangGraph orchestration.
+- Shared agent state.
+- Conditional workflow execution.
+- Agent execution logging.
+
+Digital Twin:
+- Interactive 2D industrial equipment simulation.
+- Dynamic equipment status.
+- Sensor value visualization.
+- Machine condition changes.
+- Simulation controls.
+
+Authentication:
+- Admin.
+- Engineer.
+- Maintenance Technician.
+
+Database:
+- PostgreSQL.
+
+Development approach:
+- Incremental phase-by-phase implementation.
+- Every phase must be runnable and tested before moving forward.
+
+---
+
+## 5. CORE PROJECT MODULES
+
+Develop the following modules.
+
+### MODULE 1: Authentication and Authorization
+
+Implement:
+- User registration.
+- User login.
+- Secure password hashing.
+- JWT authentication.
+- Access token validation.
+- Role-based access control.
+- User profile.
+- Logout.
+- Protected frontend routes.
+- Account management.
+
+Roles:
+
+ADMIN:
+- Complete system access.
+- Manage users.
+- Manage machines.
+- Manage datasets.
+- Manage ML models.
+- Monitor agents.
+- View all reports.
+- Configure the system.
+
+ENGINEER:
+- Monitor machines.
+- Upload datasets.
+- Analyze sensor readings.
+- Run failure predictions.
+- View SHAP explanations.
+- Operate digital twin simulations.
+- Review maintenance recommendations.
+
+MAINTENANCE TECHNICIAN:
+- View assigned maintenance tasks.
+- Access machine health information.
+- View approved recommendations.
+- Update task status.
+- Record maintenance activities.
+
+Enforce authorization in the backend, not only in the React interface.
+
+### MODULE 2: Industrial Machine Management
+
+Implement:
+- Add machine.
+- Edit machine.
+- Delete machine with appropriate authorization.
+- View machine details.
+- Machine identification.
+- Machine category.
+- Manufacturer.
+- Installation date.
+- Operating hours.
+- Current status.
+- Machine location.
+- Sensor configuration.
+- Machine health history.
+
+Support different equipment categories through configurable metadata.
+
+### MODULE 3: Sensor Monitoring
+
+Monitor the following sensor parameters:
+
+1. Temperature.
+2. Vibration.
+3. Pressure.
+4. RPM.
+5. Operating hours.
+
+Features:
+- Live sensor simulation.
+- Historical readings.
+- Time-series charts.
+- Sensor threshold configuration.
+- Abnormal value detection.
+- Machine-wise sensor filtering.
+- Date-range filtering.
+- Sensor status indicators.
+- Data freshness indicators.
+
+Use WebSockets or an appropriate streaming mechanism for simulated real-time updates.
+
+Clearly identify simulated sensor data.
+
+### MODULE 4: Dataset Management
+
+Implement:
+- CSV upload.
+- Dataset validation.
+- Column identification.
+- Missing value detection.
+- Duplicate detection.
+- Data type validation.
+- Dataset preview.
+- Dataset statistics.
+- Dataset history.
+- Dataset download.
+- Training dataset selection.
+
+Create separate preprocessing pipelines for different equipment datasets.
+
+Do not combine incompatible datasets into one training dataset without a valid feature mapping and domain justification.
+
+### MODULE 5: Machine Learning Prediction Engine
+
+Develop the following algorithms.
+
+A. Logistic Regression
+- Baseline failure classification.
+
+B. Random Forest
+- Failure classification.
+- Feature importance.
+
+C. XGBoost
+- Advanced failure classification.
+
+D. Gradient Boosting
+- Comparative classification.
+
+E. Isolation Forest
+- Unsupervised anomaly detection.
+
+F. LSTM
+- Sequential sensor analysis.
+
+Model training requirements:
+- Train/test separation.
+- Appropriate stratified or chronological splitting.
+- Cross-validation where suitable.
+- Feature preprocessing.
+- Hyperparameter configuration.
+- Model persistence.
+- Model versioning.
+- Evaluation metrics.
+- Prediction API.
+
+Classification metrics:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- ROC-AUC.
+- Confusion matrix.
+- Precision-recall analysis.
+
+Handle class imbalance and data leakage.
+
+Use recall, precision and calibration alongside accuracy when evaluating failure prediction.
+
+Do not claim that an ML model predicts exact future failure times unless the training data supports that task.
+
+### MODULE 6: Remaining Useful Life Prediction
+
+Implement an independent RUL research module.
+
+Use NASA C-MAPSS for engine degradation analysis.
+
+Features:
+- Cycle tracking.
+- Degradation trend analysis.
+- RUL estimation.
+- Actual versus predicted RUL comparison.
+- MAE.
+- RMSE.
+- Model evaluation.
+
+Keep C-MAPSS RUL models separate from AI4I classification models.
+
+Clearly explain the limitations of RUL estimates.
+
+### MODULE 7: Explainable AI
+
+Integrate SHAP.
+
+Implement:
+- Global feature importance.
+- Local prediction explanation.
+- SHAP summary plot.
+- Feature contribution chart.
+- Positive and negative prediction contributions.
+- Machine-specific explanation.
+
+Example:
+
+Machine: MCH-001
+
+Predicted failure risk: 78%
+
+Important contributing factors:
+- Elevated temperature.
+- Increased vibration.
+- Abnormal operating conditions.
+
+These are illustrative values, not actual model outputs.
+
+Display explanations generated from actual model calculations.
+
+Do not allow the LLM to fabricate SHAP values or model confidence.
+
+### MODULE 8: Anomaly Detection
+
+Implement Isolation Forest.
+
+Features:
+- Normal operating condition detection.
+- Abnormal sensor pattern detection.
+- Anomaly score.
+- Anomaly severity classification.
+- Anomaly event history.
+- Sensor-level anomaly visualization.
+- Machine-specific anomaly analysis.
+
+Clearly distinguish anomaly detection from confirmed equipment failure.
+
+---
+
+## 6. SIX SPECIALIZED AI AGENTS
+
+Use LangGraph to coordinate six specialized agents.
+
+Each agent must have a separate Python module, defined responsibilities, inputs, outputs, error handling and execution logs.
+
+### AGENT 1: DATA INTELLIGENCE AGENT
+
+File:
+data_agent.py
+
+Responsibilities:
+- Receive sensor data.
+- Validate data.
+- Check missing values.
+- Identify invalid measurements.
+- Perform preprocessing.
+- Normalize required features.
+- Prepare structured data for subsequent agents.
+
+Output:
+- Validated sensor data.
+- Data quality report.
+- Preprocessing status.
+
+### AGENT 2: ANOMALY DETECTION AGENT
+
+File:
+anomaly_agent.py
+
+Responsibilities:
+- Receive validated sensor data.
+- Execute Isolation Forest.
+- Identify abnormal readings.
+- Calculate anomaly scores.
+- Determine anomaly severity.
+- Generate anomaly events.
+
+Output:
+- Anomaly status.
+- Anomaly score.
+- Abnormal feature information.
+- Detection explanation.
+
+### AGENT 3: FAILURE PREDICTION AGENT
+
+File:
+prediction_agent.py
+
+Responsibilities:
+- Execute trained classification models.
+- Predict failure probability.
+- Identify predicted failure category when supported.
+- Calculate model confidence using appropriate methodology.
+- Retrieve model version.
+- Generate prediction results.
+
+Output:
+- Failure probability.
+- Predicted class.
+- Model name.
+- Model version.
+- Relevant evaluation information.
+
+Only trained ML models can generate authoritative numerical predictions.
+
+### AGENT 4: EXPLAINABILITY AGENT
+
+File:
+explainability_agent.py
+
+Responsibilities:
+- Retrieve model predictions.
+- Calculate SHAP explanations.
+- Identify influential sensor parameters.
+- Explain positive and negative feature contributions.
+- Prepare human-readable explanations.
+
+Output:
+- SHAP feature contributions.
+- Important parameters.
+- Technical explanation.
+- Explanation metadata.
+
+### AGENT 5: MAINTENANCE INTELLIGENCE AGENT
+
+File:
+maintenance_agent.py
+
+Responsibilities:
+- Analyze verified anomaly and prediction results.
+- Retrieve equipment information.
+- Review maintenance history.
+- Generate maintenance recommendations.
+- Suggest inspection priorities.
+- Create draft maintenance tasks.
+
+Use Groq Cloud API to generate explanations and recommendations based on verified system data.
+
+Never directly execute physical maintenance actions or control industrial machinery.
+
+All recommendations must be reviewed and approved by authorized human personnel.
+
+### AGENT 6: REPORT GENERATION AGENT
+
+File:
+report_agent.py
+
+Responsibilities:
+- Collect outputs from previous agents.
+- Prepare technical summaries.
+- Generate equipment health reports.
+- Include prediction history.
+- Include anomaly events.
+- Include SHAP explanations.
+- Include maintenance recommendations.
+- Generate downloadable PDF reports.
+
+---
+
+## 7. LANGGRAPH ORCHESTRATION
+
+File:
+orchestrator.py
+
+Create a shared state schema using TypedDict or an appropriate Pydantic-compatible design.
+
+Workflow:
+
+START
+  |
+  v
+DATA INTELLIGENCE AGENT
+  |
+  v
+ANOMALY DETECTION AGENT
+  |
+  v
+FAILURE PREDICTION AGENT
+  |
+  v
+EXPLAINABILITY AGENT
+  |
+  v
+MAINTENANCE INTELLIGENCE AGENT
+  |
+  v
+REPORT GENERATION AGENT
+  |
+  v
+END
+
+Implement:
+- Shared state.
+- Agent communication.
+- Conditional execution.
+- State validation.
+- Exception handling.
+- Retry policies where appropriate.
+- Agent execution history.
+- Execution timestamps.
+- Workflow status.
+- Error reporting.
+
+Use deterministic ML outputs for predictions and use Groq for natural-language interpretation.
+
+The workflow must remain usable if the Groq API is temporarily unavailable. Core ML prediction must not depend on LLM availability.
+
+---
+
+## 8. GROQ CLOUD AI INTEGRATION
+
+Use Groq Cloud API.
+
+Implement:
+- Environment-based API key management.
+- Secure backend-only API access.
+- Configurable model selection.
+- Structured prompts.
+- Response validation.
+- API timeout handling.
+- Rate-limit handling.
+- Error handling.
+- Conversation history where appropriate.
+
+AI Assistant capabilities:
+
+- Explain machine health.
+- Explain model predictions.
+- Summarize anomaly events.
+- Explain SHAP contributions.
+- Summarize maintenance history.
+- Answer questions about uploaded datasets.
+- Explain equipment health reports.
+
+The assistant must answer using available SentinelAI database records and model outputs.
+
+It must not invent sensor measurements, predictions, equipment status or maintenance history.
+
+---
+
+## 9. INTERACTIVE 2D DIGITAL TWIN
+
+Develop an interactive 2D Digital Twin.
+
+Use React, CSS, SVG and JavaScript.
+
+Create an industrial equipment visualization with:
+- Machine representation.
+- Sensor indicators.
+- Temperature indicator.
+- Vibration indicator.
+- Pressure indicator.
+- RPM indicator.
+- Machine health status.
+- Anomaly indicators.
+- Risk status.
+
+Simulation functionality:
+- Start simulation.
+- Pause simulation.
+- Resume simulation.
+- Reset simulation.
+- Adjust simulation speed.
+- Change supported operating parameters.
+- Display historical trends.
+- Compare baseline and simulated conditions.
+
+When simulation parameters change:
+1. Update the simulated sensor values.
+2. Send the scenario to the backend.
+3. Run the relevant ML analysis.
+4. Receive updated anomaly and failure predictions.
+5. Update the digital twin visualization.
+6. Display the simulation results.
+
+Keep simulated scenarios separate from actual machine records.
+
+The digital twin is a decision-support simulation and must not be presented as a validated physical replica.
+
+---
+
+## 10. FRONTEND APPLICATION PAGES
+
+Develop the following pages.
+
+1. Login.
+2. Registration.
+3. Main Dashboard.
+4. Machine Management.
+5. Machine Details.
+6. Sensor Monitoring.
+7. Dataset Management.
+8. Dataset Explorer.
+9. Failure Prediction.
+10. Anomaly Detection.
+11. Explainable AI.
+12. Remaining Useful Life.
+13. Digital Twin Simulation.
+14. Maintenance Management.
+15. AI Assistant.
+16. Agent Monitoring.
+17. Reports and Analytics.
+18. Model Management.
+19. User Management.
+20. User Profile.
+21. System Settings.
+
+Each page must contain working functionality and real API integration.
+
+Do not use static dummy data as a substitute for implemented backend functionality.
+
+If demonstration data is necessary, create a clearly identified demo dataset or simulation service.
+
+---
+
+## 11. INDUSTRIAL DASHBOARD DESIGN
+
+Design a professional industrial intelligence interface.
+
+Visual direction:
+- Modern industrial control room.
+- Dark navy or charcoal background.
+- Blue and cyan accents.
+- Professional typography.
+- Consistent spacing.
+- Responsive layout.
+- Clear status indicators.
+- Minimal unnecessary animations.
+
+Dashboard KPI cards:
+- Total machines.
+- Healthy machines.
+- Warning machines.
+- Critical machines.
+- Active anomalies.
+- Predictions generated.
+- Pending maintenance tasks.
+- Agent workflow status.
+
+Charts:
+- Temperature trend.
+- Vibration trend.
+- Pressure trend.
+- RPM trend.
+- Machine health distribution.
+- Failure prediction history.
+- Anomaly frequency.
+- Maintenance activity.
+
+Include:
+- Sidebar navigation.
+- Top navigation.
+- Notifications.
+- User profile.
+- Machine search.
+- Filters.
+- Date selectors.
+- Loading states.
+- Empty states.
+- Error messages.
+
+Use Recharts for data visualization.
+
+All charts must consume backend data.
+
+---
+
+## 12. POSTGRESQL DATABASE ARCHITECTURE
+
+Use SQLAlchemy ORM and Alembic migrations.
+
+Create the following tables:
+
+1. users
+2. machines
+3. sensors
+4. sensor_readings
+5. datasets
+6. predictions
+7. anomaly_events
+8. explanations
+9. maintenance_tasks
+10. maintenance_history
+11. agent_logs
+12. model_versions
+13. simulation_sessions
+14. simulation_readings
+15. reports
+16. ai_conversations
+17. ai_messages
+18. audit_logs
+
+Define:
+- Primary keys.
+- Foreign keys.
+- Relationships.
+- Unique constraints.
+- Indexes.
+- Timestamps.
+- Appropriate data types.
+- Data validation.
+
+Use database transactions where necessary.
+
+Never store passwords in plaintext.
+
+Provide SQL commands to create the database and explain every table.
+
+---
+
+## 13. FASTAPI BACKEND ARCHITECTURE
+
+Organize the backend into modular components.
+
+Required directories:
+
+app/
+  main.py
+  core/
+  database/
+  models/
+  schemas/
+  routes/
+  services/
+  ml/
+  agents/
+  digital_twin/
+  utils/
+
+Implement REST API endpoints for:
+
+Authentication:
+- POST /api/auth/register
+- POST /api/auth/login
+- GET /api/auth/me
+
+Machines:
+- GET /api/machines
+- POST /api/machines
+- GET /api/machines/{machine_id}
+- PUT /api/machines/{machine_id}
+- DELETE /api/machines/{machine_id}
+
+Sensors:
+- GET /api/sensors
+- GET /api/sensors/readings
+- POST /api/sensors/readings
+
+Datasets:
+- POST /api/datasets/upload
+- GET /api/datasets
+- GET /api/datasets/{dataset_id}
+
+Predictions:
+- POST /api/predictions/run
+- GET /api/predictions
+- GET /api/predictions/{prediction_id}
+
+Anomalies:
+- POST /api/anomalies/detect
+- GET /api/anomalies
+
+Explainability:
+- POST /api/explainability/run
+- GET /api/explainability/{prediction_id}
+
+Digital Twin:
+- POST /api/digital-twin/simulate
+- GET /api/digital-twin/status
+- POST /api/digital-twin/reset
+
+Maintenance:
+- GET /api/maintenance/tasks
+- POST /api/maintenance/tasks
+- PUT /api/maintenance/tasks/{task_id}
+
+Agents:
+- POST /api/agents/workflow/run
+- GET /api/agents/logs
+
+Reports:
+- POST /api/reports/generate
+- GET /api/reports
+- GET /api/reports/{report_id}/download
+
+AI Assistant:
+- POST /api/assistant/chat
+- GET /api/assistant/history
+
+Model Management:
+- GET /api/models
+- POST /api/models/train
+- GET /api/models/evaluations
+
+Provide request schemas, response schemas, status codes and error handling.
+
+---
+
+## 14. SECURITY REQUIREMENTS
+
+Implement:
+- JWT-based authentication.
+- Password hashing.
+- Role-based access control.
+- Environment variable management.
+- CORS configuration.
+- Input validation.
+- File upload validation.
+- File size restrictions.
+- SQL injection prevention through ORM.
+- Secure error handling.
+- API rate limiting where appropriate.
+- Audit logs.
+- Authorization checks for reports and datasets.
+
+Never expose Groq API keys or database credentials to the React frontend.
+
+---
+
+## 15. RESEARCH AND MODEL EVALUATION
+
+Create a dedicated research evaluation module.
+
+Research objectives:
+
+Experiment 1:
+Compare Logistic Regression, Random Forest, Gradient Boosting and XGBoost.
+
+Experiment 2:
+Evaluate Isolation Forest for anomaly detection.
+
+Experiment 3:
+Evaluate model generalization on unseen operating conditions where dataset design permits.
+
+Experiment 4:
+Investigate LSTM-based sequential sensor analysis.
+
+Experiment 5:
+Evaluate NASA C-MAPSS RUL prediction.
+
+Experiment 6:
+Analyze SHAP explanations.
+
+Experiment 7:
+Evaluate end-to-end multi-agent workflow performance.
+
+Generate:
+- Evaluation tables.
+- Confusion matrices.
+- ROC curves.
+- Precision-recall curves.
+- Feature importance plots.
+- SHAP plots.
+- RUL prediction plots.
+- Execution time comparisons.
+
+Use reproducible random seeds and document experimental limitations.
+
+Do not fabricate research results or claim a model is accurate before it has been evaluated.
+
+---
+
+## 16. COMPLETE FOLDER STRUCTURE
+
+Create this organized project:
+
+sentinelai/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── charts/
+│   │   ├── digital-twin/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   ├── context/
+│   │   ├── routes/
+│   │   ├── utils/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── .env.example
+│
+├── backend/
+│   ├── app/
+│   │   ├── core/
+│   │   ├── database/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   ├── ml/
+│   │   ├── agents/
+│   │   ├── digital_twin/
+│   │   ├── utils/
+│   │   └── main.py
+│   │
+│   ├── datasets/
+│   ├── trained_models/
+│   ├── reports/
+│   ├── tests/
+│   ├── requirements.txt
+│   ├── .env.example
+│   └── alembic.ini
+│
+├── docs/
+│   ├── architecture.md
+│   ├── database.md
+│   ├── api_documentation.md
+│   ├── research_methodology.md
+│   └── user_guide.md
+│
+├── README.md
+└── .gitignore
+
+Add files and modules when required, but preserve a clear separation of responsibilities.
+
+---
+
+## 17. DEVELOPMENT PHASES
+
+Develop the complete project through these phases.
+
+PHASE 1: Project initialization and environment setup.
+PHASE 2: PostgreSQL database and authentication.
+PHASE 3: Dataset acquisition and preprocessing.
+PHASE 4: Machine Learning training and evaluation.
+PHASE 5: Anomaly detection and SHAP explainability.
+PHASE 6: Remaining Useful Life research module.
+PHASE 7: Six specialized AI agents and LangGraph.
+PHASE 8: FastAPI backend integration.
+PHASE 9: React frontend and industrial dashboard.
+PHASE 10: Real-time sensor simulation.
+PHASE 11: Interactive 2D Digital Twin.
+PHASE 12: Maintenance management.
+PHASE 13: Groq AI Assistant.
+PHASE 14: Report generation and analytics.
+PHASE 15: Testing, optimization and security.
+PHASE 16: Final documentation and project presentation.
+
+---
+
+## 18. DEVELOPMENT INSTRUCTIONS
+
+Follow these rules strictly.
+
+1. Start with Phase 1.
+2. Do not generate the entire application in one response.
+3. Implement one phase at a time.
+4. Explain the purpose of every folder.
+5. Explain every important code file.
+6. Provide complete code, not incomplete snippets.
+7. Include the exact file path before every code block.
+8. Include all imports and dependencies.
+9. Include installation commands.
+10. Use Windows PowerShell-compatible commands.
+11. Provide alternative commands when PowerShell execution policies cause problems.
+12. Explain environment variables.
+13. Never hardcode API keys or passwords.
+14. Include database configuration.
+15. Explain how frontend and backend communicate.
+16. Provide exact commands to run the application.
+17. Include expected terminal outputs.
+18. Provide API testing instructions.
+19. Include common errors and solutions.
+20. Test every module before proceeding.
+21. Maintain compatibility between previously developed phases.
+22. Never silently replace existing working files.
+23. When changing a file, provide its complete revised contents.
+24. Never use imaginary API responses or fabricated ML evaluation results.
+25. Clearly identify features that are simulated versus connected to actual data.
+
+For each phase, follow this response structure:
+
+A. Phase objective.
+B. Architecture explanation.
+C. Folder and file creation.
+D. Installation commands.
+E. Complete working code.
+F. Line-by-line explanation.
+G. Database changes if required.
+H. How to run.
+I. How to test.
+J. Expected output.
+K. Common errors and fixes.
+L. Phase completion checklist.
+
+Do not move to the next phase until the current phase has been implemented and its verification steps are explained.
+
+When the user shares an error or screenshot:
+- Analyze the exact error.
+- Identify the root cause.
+- Provide the corrected complete code or command.
+- Explain why the issue occurred.
+- Preserve the existing project architecture.
+
+---
+
+## 19. FINAL DELIVERABLES
+
+The completed SentinelAI project must include:
+
+1. Complete React frontend.
+2. Complete FastAPI backend.
+3. PostgreSQL database.
+4. Secure role-based authentication.
+5. Industrial machine management.
+6. Sensor monitoring.
+7. Dataset upload and processing.
+8. Failure prediction models.
+9. Anomaly detection.
+10. RUL estimation research module.
+11. SHAP explainability.
+12. Six functional AI agents.
+13. LangGraph orchestration.
+14. Groq-powered AI assistant.
+15. Interactive 2D Digital Twin.
+16. Maintenance management.
+17. PDF report generation.
+18. Model evaluation dashboard.
+19. Automated tests.
+20. Technical documentation.
+21. Installation and execution guide.
+22. Final-year project report structure.
+23. Research methodology.
+24. Architecture diagrams.
+25. Demonstration workflow.
+
+The final system must be demonstrable locally on a Windows development machine.
+
+---
+
+## 20. START DEVELOPMENT
+
+Begin with:
+
+**PHASE 1 – SENTINELAI PROJECT INITIALIZATION AND ENVIRONMENT SETUP**
+
+First provide:
+- Architecture overview.
+- Complete Phase 1 folder structure.
+- Required software installation.
+- Python environment setup.
+- React + Vite initialization.
+- Backend dependency installation.
+- requirements.txt.
+- package.json.
+- .env.example.
+- Basic FastAPI application.
+- Basic React application.
+- Frontend-backend connectivity test.
+- Exact Windows PowerShell commands.
+- Verification checklist.
+
+Ensure Phase 1 runs successfully before continuing.
+
+Act as the lead developer and technical mentor throughout the entire project.
+
+**Start Phase 1 now.**

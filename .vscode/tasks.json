@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start local app",
+			"type": "shell",
+			"command": "npm install ; npm run dev",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check runtimes",
+			"type": "shell",
+			"command": "where.exe node 2>$null; where.exe npm 2>$null; where.exe bun 2>$null; where.exe python 2>$null",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install Node.js and start app",
+			"type": "shell",
+			"command": "winget install --id OpenJS.NodeJS.LTS --exact --accept-package-agreements --accept-source-agreements",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

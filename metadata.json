@@ -1,0 +1,6 @@
+{
+  "name": "SentinelAI",
+  "description": "Autonomous Predictive Infrastructure Failure Intelligence System — Phase 1 Environment & Connectivity Workbench",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
